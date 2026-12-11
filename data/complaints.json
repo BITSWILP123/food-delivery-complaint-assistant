@@ -1,0 +1,22 @@
+[
+    {
+        "ticket_id": "CMP2861",
+        "order_id": "FD1001",
+        "issue": "missing_item"
+    },
+    {
+        "ticket_id": "CMP5320",
+        "order_id": "FD1002",
+        "issue": "wrong_item"
+    },
+    {
+        "ticket_id": "CMP7333",
+        "order_id": "FD1003",
+        "issue": "late_delivery"
+    },
+    {
+        "ticket_id": "CMP2214",
+        "order_id": "FD1001",
+        "issue": "missing_item"
+    }
+]
