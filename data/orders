@@ -1,0 +1,25 @@
+[
+ {
+   "order_id":"FD1001",
+   "customer_name":"Rahul",
+   "items":["Burger","Fries","Coke"],
+   "amount":450,
+   "status":"Delivered"
+ },
+
+ {
+   "order_id":"FD1002",
+   "customer_name":"Anita",
+   "items":["Pizza","Garlic Bread"],
+   "amount":650,
+   "status":"Delivered"
+ },
+
+ {
+   "order_id":"FD1003",
+   "customer_name":"Amit",
+   "items":["Chicken Biryani"],
+   "amount":320,
+   "status":"Delivered"
+ }
+]
